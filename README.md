@@ -4,3 +4,9 @@ Repositrório para projeto da UC de integração de sistemas
 ## Descrição
 
 Repositório destinado ao desenvolvimento e documentação das atividades práticas da Unidade Curricular de Integração de Sistemas, do Mestrado em Engenharia Informática e Desenvolvimento Web da Universidade Aberta.
+
+## Atividade — Preparação do ambiente Git/GitHub
+
+O controlo de versões permite manter um histórico das alterações efetuadas ao longo do projeto da UC, assegurando a rastreabilidade, verificação de alterações efetuadas e os autores e datas das mesmas.
+Este controlo também facilita bastante a recuperação de versões anteriores em caso de algum erro ou problema que apague os ficheiros locais.
+Em caso de haver vários intervenientes, este controlo facilita a colaboração deles criando forks para cada um trabalho na atividade proposta. Isto faz com que não existam depois problemas ao pegar em no projecto em "estados diferentes", uma vez que ao juntá-los, caso não houve-se este controlo, apenas a última versão guardada ia aparecer, sendo perdidas as contribuições feitas anteriormente.
